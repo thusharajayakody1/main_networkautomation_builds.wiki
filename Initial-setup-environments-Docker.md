@@ -1,0 +1,4 @@
+Docker images with the requirements were created inside the Jenkins job to run the python code successfully. but initially
+                   code was tested in GNS3 before the pipeline through the docker container used by network engineers widely for python implementation and ansible implementation. this needs to be pulled and installed in the GNS3 VM as a prerequisite
+                   docker image network automation GNS3 - https://www.gns3.com/marketplace/appliance/network-automation
+                   first, download the GNS3 Appliance given in the link and install it in the GNS3 GUI. it will pull the docker image automatically once imported into a topology. (this will be discussed in the later chapters).

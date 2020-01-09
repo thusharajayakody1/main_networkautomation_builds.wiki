@@ -12,3 +12,7 @@ The networking technologies implemented in the above topology
 * VTP Prunning
 * Ether-Channel (PAgp/LaCP)
 * Cisco Discovery protocol
+
+These Configurations are typically done by a network administrator on a production/Actual network environment.
+                    Using python  2.7/ 3 / 3+ and support libraries such as paramiko
+                    these configurations can be done via a python code using an API or SSH.

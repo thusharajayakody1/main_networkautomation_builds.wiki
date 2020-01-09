@@ -5,4 +5,4 @@ According to the Jenkins site its the industry-leading open source automation se
       installation of the Jenkins server in a Unixlike system is the first step of this initial setup. this guide will walk you through the installation of 
       Jenkins in any os (using a Debian os is recommended for this project) -https://jenkins.io/doc/book/installing/
 
-      I used an ubuntu 18.04.3 LTS Debian image virtualized upon the prior mentioned windows system along with VMware workstation PRO. On which I have also installed the GNS3 Virtual machine. On this Ubuntu VM, I installed the Jenkins server.
+      ****I used an ubuntu 18.04.3 LTS Debian image virtualized upon the prior mentioned windows system along with VMware workstation PRO. On which I have also installed the GNS3 Virtual machine. On this Ubuntu VM, I installed the Jenkins server.

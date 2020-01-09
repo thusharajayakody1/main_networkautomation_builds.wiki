@@ -1,0 +1,2 @@
+The main goal of this project is to reduce Network Downtime by using CICD techniques. Troubleshoot code in a virtualized production environment.
+Test the network configurations work as they are supposed to before Deploying the Code to the production environment.

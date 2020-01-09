@@ -1,1 +1,3 @@
-s
+An Amazon EC2 Instance was used as the deployment server. Running an Ubuntu Debian system. docker was installed on the deployment
+                        Server manually. This is the only prerequisite for the deployment server, which will be discussed further.
+      Putty was used as the client to the Amazon EC2 instance, and solarPutty was used as the SSH/telnet Client of the Virtualized router images.

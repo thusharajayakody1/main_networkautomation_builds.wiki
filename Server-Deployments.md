@@ -1,0 +1,1 @@
+This is where the created Docker image is run. Putty can be configured to access amazonec2 console checking out server status.
